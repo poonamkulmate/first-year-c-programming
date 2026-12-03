@@ -1,2 +1,2 @@
-# first-year-c-programming
+# first-year-programs
 programs
